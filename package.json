@@ -5,11 +5,11 @@
   "repository": "https://github.com/nezhazheng/code-box",
   "private": true,
   "dependencies": {
-    "@anthropic-ai/claude-code": "2.1.336",
+    "@anthropic-ai/claude-code": "2.1.337",
     "@openai/codex": "0.174.0",
     "@google/gemini-cli": "0.72.0",
     "opencode-ai": "1.19.6",
-    "oh-my-opencode": "5.1.92"
+    "oh-my-opencode": "5.1.96"
   },
   "scripts": {
     "smoke-test": "./smoke-test.sh"
