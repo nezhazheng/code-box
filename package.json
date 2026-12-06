@@ -9,7 +9,7 @@
     "@openai/codex": "0.174.0",
     "@google/gemini-cli": "0.72.0",
     "opencode-ai": "1.19.6",
-    "oh-my-opencode": "5.1.99"
+    "oh-my-opencode": "5.1.101"
   },
   "scripts": {
     "smoke-test": "./smoke-test.sh"
