@@ -7,7 +7,7 @@
   "dependencies": {
     "@anthropic-ai/claude-code": "2.1.337",
     "@openai/codex": "0.174.0",
-    "@google/gemini-cli": "0.72.0",
+    "@google/gemini-cli": "0.72.1",
     "opencode-ai": "1.19.6",
     "oh-my-opencode": "5.1.101"
   },
